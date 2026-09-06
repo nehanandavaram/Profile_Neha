@@ -58,4 +58,4 @@ Being fully static, this site can be deployed as-is to any static host — GitHu
 
 - Email: nehanandavaram@gmail.com
 - GitHub: [github.com/nehanandavaram](https://github.com/nehanandavaram)
-- LinkedIn: [linkedin.com/in/neha-nandavaram-a9138b31b](https://www.linkedin.com/in/neha-nandavaram-a9138b31b/)
+- LinkedIn: [linkedin.com/in/neha-nandavaram](https://www.linkedin.com/in/neha-nandavaram-a9138b31b/)
